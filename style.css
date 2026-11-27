@@ -1,0 +1,155 @@
+/* =========================================================
+   About Me - Personal Website of Siti Hawa Ramadhani
+   Colours: baby pink, blush, dusty rose, mauve
+   ========================================================= */
+
+:root {
+  --baby-pink: #f4c2c2;
+  --blush: #f9dde0;
+  --dusty-rose: #c98b95;
+  --mauve: #7d4e68;
+  --dark: #432a37;
+  --cream: #fffafa;
+}
+
+/* ---------- General ---------- */
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--cream);
+  color: var(--dark);
+  font-family: "Poppins", Verdana, sans-serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--mauve);
+}
+
+a { color: var(--mauve); }
+
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 8px; top: 8px; z-index: 10; background: #fff; padding: 8px; }
+
+/* ---------- Header and menu ---------- */
+.tools { background-color: var(--mauve); color: #fff; }
+.tools button { border: 1px solid #fff; background: transparent; color: #fff; border-radius: 20px; margin: 2px; cursor: pointer; }
+.tools a { color: #fff; }
+
+.menu { background-color: var(--baby-pink); }
+.menu a { color: var(--dark); font-weight: 600; }
+.menu a.active { background-color: var(--mauve); color: #fff; }
+
+.hero {
+  background: url("../images/banner.svg") center / cover;
+  text-align: center;
+  padding: 56px 16px;
+}
+.hero h1 { font-size: 46px; margin: 0; }
+
+/* ---------- Content ---------- */
+main { max-width: 1000px; margin: auto; }
+
+.card {
+  background-color: #fff;
+  border-radius: 22px;
+  border: 1px solid var(--blush);
+  box-shadow: 0 6px 20px rgba(125, 78, 104, 0.12);
+  padding: 20px 28px;
+  margin-bottom: 24px;
+}
+
+.pill {
+  display: inline-block;
+  background-color: var(--blush);
+  color: var(--dark);
+  border-radius: 25px;
+  padding: 8px 18px;
+  margin: 4px;
+  text-decoration: none;
+}
+.pill:hover { background-color: var(--baby-pink); }
+
+.profile {
+  width: 100%;
+  max-width: 260px;
+  border-radius: 50% 50% 20px 20px;
+  border: 6px solid var(--baby-pink);
+}
+
+.photo { width: 100%; height: 240px; object-fit: cover; border-radius: 16px; }
+
+.text-rose { color: #a14d67; }
+
+pre {
+  background-color: var(--blush);
+  border-radius: 14px;
+  padding: 16px;
+  white-space: pre-wrap;
+}
+
+/* ---------- Custom list markers ---------- */
+ul.flower { list-style: none; padding-left: 4px; }
+ul.flower li::before { content: "\273F  "; color: #a14d67; }
+
+ul.heart { list-style: none; padding-left: 4px; }
+ul.heart li::before { content: "\2665  "; color: #a14d67; }
+
+/* ---------- Tables ---------- */
+table.pretty { width: 100%; border-collapse: collapse; }
+table.pretty caption { font-weight: bold; color: var(--mauve); padding: 8px; }
+table.pretty th, table.pretty td { border: 1px solid var(--dusty-rose); padding: 10px; vertical-align: middle; }
+table.pretty thead th { background-color: var(--mauve); color: #fff; }
+table.pretty tbody th { background-color: var(--baby-pink); }
+table.pretty tbody tr:hover td { background-color: var(--blush); }
+table.pretty img { width: 150px; border-radius: 10px; }
+
+/* ---------- Gallery and multimedia ---------- */
+.thumb { width: 100%; border-radius: 16px; transition: transform 0.3s; }
+.thumb:hover { transform: scale(1.05); }
+.full { max-width: 100%; max-height: 70vh; border-radius: 16px; }
+video, .poster { width: 100%; max-width: 640px; border-radius: 16px; }
+audio { width: 100%; }
+.family-map { max-width: 100%; height: auto; border-radius: 16px; }
+
+/* ---------- Animation ---------- */
+.float { display: inline-block; animation: float 3s ease-in-out infinite; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-12px) rotate(20deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float { animation: none; }
+}
+
+/* ---------- Footer ---------- */
+footer { background-color: var(--blush); font-size: 14px; }
+
+/* ---------- Accessibility options ---------- */
+body.contrast, body.contrast .card, body.contrast footer,
+body.contrast .menu, body.contrast .tools, body.contrast pre,
+body.contrast .pill, body.contrast .hero,
+body.contrast table.pretty th, body.contrast table.pretty td {
+  background: #000 !important;
+  color: #fff !important;
+  border-color: #fff;
+}
+body.contrast a, body.contrast h1, body.contrast h2, body.contrast h3,
+body.contrast caption, body.contrast .text-rose { color: #ffe14d !important; }
+
+body.text-only img, body.text-only video, body.text-only iframe { display: none; }
+body.text-only .hero { background: none; }
+body.text-only .alt-text { display: block; }
+.alt-text { display: none; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .card { padding: 16px; }
+  .w3-responsive { overflow-x: auto; }
+  table.pretty { font-size: 12px; }
+  table.pretty th, table.pretty td { padding: 4px; overflow-wrap: anywhere; }
+  table.pretty img { width: 70px; }
+}
