@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Siti Hawa Ramadhani">
+  <meta name="description" content="Biodata page of Siti Hawa Ramadhani's personal website">
+  <title>Biodata | About Me - Hawa</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display|Poppins">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Accessibility tools and digital clock -->
+  <div class="tools w3-container w3-padding-small w3-center w3-small">
+    <span id="clock"></span> &nbsp;
+    <button onclick="changeText(10)">A+ Bigger text</button>
+    <button onclick="changeText(-10)">A- Smaller text</button>
+    <button onclick="toggleMode('contrast')">High contrast</button>
+    <button onclick="toggleMode('text-only')">Text only</button>
+    <a href="links.html#support">Support software</a>
+  </div>
+
+  <!-- Navigation menu -->
+  <nav class="menu w3-bar w3-center">
+    <button class="w3-bar-item w3-button w3-hide-large" onclick="toggleMenu()">&#9776; Menu</button>
+    <a href="index.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Home</a>
+    <a href="biodata.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium active">Biodata</a>
+    <a href="education.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Education</a>
+    <a href="experience.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Experience</a>
+    <a href="family.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Family</a>
+    <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Gallery</a>
+    <a href="multimedia.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Multimedia</a>
+    <a href="links.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Links</a>
+    <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Site Map</a>
+    <a href="search.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Search</a>
+    <div id="smallMenu" class="w3-bar-block w3-hide w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button">Home</a>
+      <a href="biodata.html" class="w3-bar-item w3-button active">Biodata</a>
+      <a href="education.html" class="w3-bar-item w3-button">Education</a>
+      <a href="experience.html" class="w3-bar-item w3-button">Experience</a>
+      <a href="family.html" class="w3-bar-item w3-button">Family</a>
+      <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+      <a href="multimedia.html" class="w3-bar-item w3-button">Multimedia</a>
+      <a href="links.html" class="w3-bar-item w3-button">Links</a>
+      <a href="sitemap.html" class="w3-bar-item w3-button">Site Map</a>
+      <a href="search.html" class="w3-bar-item w3-button">Search</a>
+    </div>
+  </nav>
+
+  <!-- Page heading -->
+  <header class="hero">
+    <span class="float w3-xxlarge text-rose" aria-hidden="true">&#10047;</span>
+    <h1>Biodata</h1>
+    <p><i>Get to know me</i></p>
+  </header>
+
+  <main id="content" class="w3-container w3-padding-24">
+
+    <p class="w3-center">
+      <a class="pill" href="#personal">Personal details</a>
+      <a class="pill" href="#interests">Hobbies and favourites</a>
+      <a class="pill" href="#skills">Skills</a>
+      <a class="pill" href="#words">My words</a>
+    </p>
+
+    <section id="personal" class="card w3-responsive">
+      <h2>Personal Details</h2>
+      <table class="pretty">
+        <caption>Biodata of Siti Hawa Ramadhani</caption>
+        <tbody>
+          <tr><th scope="row">Full name</th><td>Siti Hawa Ramadhani</td></tr>
+          <tr><th scope="row">Nickname</th><td>Hawa</td></tr>
+          <tr><th scope="row">Date of birth</th><td>18<sup>th</sup> October 2006 (20 years old)</td></tr>
+          <tr><th scope="row">Place of birth</th><td>Ampang, Kuala Lumpur</td></tr>
+          <tr><th scope="row">Nationality</th><td>Malaysian</td></tr>
+          <tr><th scope="row">Languages</th><td>English and Malay</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="w3-row-padding" id="interests">
+      <div class="w3-half">
+        <section class="card">
+          <h2>Hobbies</h2>
+          <ul class="flower">
+            <li>Singing</li>
+            <li>Cooking</li>
+            <li>Watching movies</li>
+            <li>Journaling</li>
+          </ul>
+        </section>
+      </div>
+      <div class="w3-half">
+        <section class="card">
+          <h2>Favourites</h2>
+          <ul class="heart">
+            <li>Food: <i>Laksa Penang</i></li>
+            <li>Movie: <i>Dead Poets Society</i></li>
+            <li>Sport: Badminton</li>
+            <li>Drink: H<sub>2</sub>O is a daily must!</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <ol type="1">
+        <li>Microsoft Word</li>
+        <li>Microsoft Excel</li>
+        <li>Microsoft PowerPoint</li>
+      </ol>
+      <p><abbr title="Information Management">IM</abbr> students use these tools often.</p>
+    </section>
+
+    <section id="words" class="card">
+      <h2>Dream and Strength</h2>
+      <ul>
+        <li><b>My dream:</b> to be a kind-hearted person and very successful in life.</li>
+        <li><b>My strength:</b> my parents.</li>
+      </ul>
+      <pre>
+      Favourite words:   "Be patient."
+      My motto:          "Be yourself always."
+      </pre>
+    </section>
+
+    <p class="w3-center"><a class="pill" href="#top">&#8679; Back to top</a></p>
+  </main>
+
+  <!-- Statement of ownership, authority and dates -->
+  <footer class="w3-container w3-center w3-padding-16">
+    <p><b>This website is owned and maintained by Siti Hawa Ramadhani</b> (UiTM ID: 2024276682)<br>
+      Diploma student, JSI110 (Class JSI1105D, Semester 5), Faculty of Information Science, UiTM Segamat<br>
+      IMD318 Individual Project | Lecturer: Madam Ummu Asyikin Binti Othman<br>
+      Contact: <a href="mailto:sitihawaramadhani119@gmail.com">sitihawaramadhani119@gmail.com</a></p>
+    <p>Created: 27 November 2026 | Last updated: 27 November 2026 | Information collected: 27 November 2026</p>
+    <p>&copy; 2026 Siti Hawa Ramadhani</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

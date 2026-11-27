@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Siti Hawa Ramadhani">
+  <meta name="description" content="Family page of Siti Hawa Ramadhani's personal website">
+  <title>Family | About Me - Hawa</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display|Poppins">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Accessibility tools and digital clock -->
+  <div class="tools w3-container w3-padding-small w3-center w3-small">
+    <span id="clock"></span> &nbsp;
+    <button onclick="changeText(10)">A+ Bigger text</button>
+    <button onclick="changeText(-10)">A- Smaller text</button>
+    <button onclick="toggleMode('contrast')">High contrast</button>
+    <button onclick="toggleMode('text-only')">Text only</button>
+    <a href="links.html#support">Support software</a>
+  </div>
+
+  <!-- Navigation menu -->
+  <nav class="menu w3-bar w3-center">
+    <button class="w3-bar-item w3-button w3-hide-large" onclick="toggleMenu()">&#9776; Menu</button>
+    <a href="index.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Home</a>
+    <a href="biodata.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Biodata</a>
+    <a href="education.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Education</a>
+    <a href="experience.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Experience</a>
+    <a href="family.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium active">Family</a>
+    <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Gallery</a>
+    <a href="multimedia.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Multimedia</a>
+    <a href="links.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Links</a>
+    <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Site Map</a>
+    <a href="search.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Search</a>
+    <div id="smallMenu" class="w3-bar-block w3-hide w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button">Home</a>
+      <a href="biodata.html" class="w3-bar-item w3-button">Biodata</a>
+      <a href="education.html" class="w3-bar-item w3-button">Education</a>
+      <a href="experience.html" class="w3-bar-item w3-button">Experience</a>
+      <a href="family.html" class="w3-bar-item w3-button active">Family</a>
+      <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+      <a href="multimedia.html" class="w3-bar-item w3-button">Multimedia</a>
+      <a href="links.html" class="w3-bar-item w3-button">Links</a>
+      <a href="sitemap.html" class="w3-bar-item w3-button">Site Map</a>
+      <a href="search.html" class="w3-bar-item w3-button">Search</a>
+    </div>
+  </nav>
+
+  <!-- Page heading -->
+  <header class="hero">
+    <span class="float w3-xxlarge text-rose" aria-hidden="true">&#10047;</span>
+    <h1>Family</h1>
+    <p><i>My greatest source of love</i></p>
+  </header>
+
+  <main id="content" class="w3-container w3-padding-24">
+
+    <section class="card w3-center">
+      <h2>My Parents and I</h2>
+      <p>Click on a person in the photo to read more.</p>
+      <img id="familyImage" src="images/family.jpg" class="family-map" usemap="#familymap"
+        width="600" height="800" alt="Hawa as a small child with her father and mother beside an old cannon">
+      <map name="familymap">
+        <area shape="rect" coords="199,362,275,555" data-coords="199,362,275,555" href="#me" alt="Me">
+        <area shape="rect" coords="115,242,240,520" data-coords="115,242,240,520" href="#father" alt="My father">
+        <area shape="rect" coords="276,300,465,780" data-coords="276,300,465,780" href="#mother" alt="My mother">
+      </map>
+      <p><i>My parents and I during a family vacation</i></p>
+      <p class="alt-text">[Image: my father, me as a small child and my mother]
+        <a href="#father">Father</a> | <a href="#me">Me</a> | <a href="#mother">Mother</a></p>
+    </section>
+
+    <div class="w3-row-padding w3-center">
+      <section id="father" class="w3-third"><div class="card">
+        <h3>My Father</h3>
+        <p>Abu Bakar bin Hamdan</p>
+      </div></section>
+      <section id="me" class="w3-third"><div class="card">
+        <h3>Me</h3>
+        <p>Siti Hawa Ramadhani</p>
+      </div></section>
+      <section id="mother" class="w3-third"><div class="card">
+        <h3>My Mother</h3>
+        <p>Rosdah @ Faridah binti Pibu</p>
+      </div></section>
+    </div>
+
+    <section class="card">
+      <h2>About My Family</h2>
+      <p>My family is my greatest source of love, support and happiness. They have always encouraged me
+        to do my best, taught me valuable lessons and supported me through every challenge. I am grateful
+        to have them in my life, as they inspire me to become a better person every day.</p>
+    </section>
+
+    <p class="w3-center"><a class="pill" href="#top">&#8679; Back to top</a></p>
+  </main>
+
+  <!-- Statement of ownership, authority and dates -->
+  <footer class="w3-container w3-center w3-padding-16">
+    <p><b>This website is owned and maintained by Siti Hawa Ramadhani</b> (UiTM ID: 2024276682)<br>
+      Diploma student, JSI110 (Class JSI1105D, Semester 5), Faculty of Information Science, UiTM Segamat<br>
+      IMD318 Individual Project | Lecturer: Madam Ummu Asyikin Binti Othman<br>
+      Contact: <a href="mailto:sitihawaramadhani119@gmail.com">sitihawaramadhani119@gmail.com</a></p>
+    <p>Created: 27 November 2026 | Last updated: 27 November 2026 | Information collected: 27 November 2026</p>
+    <p>&copy; 2026 Siti Hawa Ramadhani</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

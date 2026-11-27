@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Siti Hawa Ramadhani">
+  <meta name="description" content="About Me page of Siti Hawa Ramadhani's personal website">
+  <title>About Me | About Me - Hawa</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display|Poppins">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Accessibility tools and digital clock -->
+  <div class="tools w3-container w3-padding-small w3-center w3-small">
+    <span id="clock"></span> &nbsp;
+    <button onclick="changeText(10)">A+ Bigger text</button>
+    <button onclick="changeText(-10)">A- Smaller text</button>
+    <button onclick="toggleMode('contrast')">High contrast</button>
+    <button onclick="toggleMode('text-only')">Text only</button>
+    <a href="links.html#support">Support software</a>
+  </div>
+
+  <!-- Navigation menu -->
+  <nav class="menu w3-bar w3-center">
+    <button class="w3-bar-item w3-button w3-hide-large" onclick="toggleMenu()">&#9776; Menu</button>
+    <a href="index.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium active">Home</a>
+    <a href="biodata.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Biodata</a>
+    <a href="education.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Education</a>
+    <a href="experience.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Experience</a>
+    <a href="family.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Family</a>
+    <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Gallery</a>
+    <a href="multimedia.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Multimedia</a>
+    <a href="links.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Links</a>
+    <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Site Map</a>
+    <a href="search.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Search</a>
+    <div id="smallMenu" class="w3-bar-block w3-hide w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button active">Home</a>
+      <a href="biodata.html" class="w3-bar-item w3-button">Biodata</a>
+      <a href="education.html" class="w3-bar-item w3-button">Education</a>
+      <a href="experience.html" class="w3-bar-item w3-button">Experience</a>
+      <a href="family.html" class="w3-bar-item w3-button">Family</a>
+      <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+      <a href="multimedia.html" class="w3-bar-item w3-button">Multimedia</a>
+      <a href="links.html" class="w3-bar-item w3-button">Links</a>
+      <a href="sitemap.html" class="w3-bar-item w3-button">Site Map</a>
+      <a href="search.html" class="w3-bar-item w3-button">Search</a>
+    </div>
+  </nav>
+
+  <!-- Page heading -->
+  <header class="hero">
+    <span class="float w3-xxlarge text-rose" aria-hidden="true">&#10047;</span>
+    <h1>About Me</h1>
+    <p><i>Be yourself always</i></p>
+  </header>
+
+  <main id="content" class="w3-container w3-padding-24">
+
+    <section class="card w3-row-padding">
+      <div class="w3-third w3-center">
+        <img src="images/profile.jpg" class="profile" alt="Profile picture of Hawa">
+        <p><i>Profile picture of Hawa</i></p>
+      </div>
+      <div class="w3-twothird">
+        <h2>Welcome!</h2>
+        <p>Welcome to my personal website! This is a little space where you can get to know me,
+          my interests, my experiences, and the things that make me who I am.</p>
+        <p>Hi! My name is <b class="text-rose">Siti Hawa Ramadhani</b>. I am 20 years old and was born on
+          18<sup>th</sup> October 2006. I am currently a student who enjoys <u>learning new things</u> and
+          gaining new experiences. In my free time, I love watching movies, listening to music, and
+          spending time with my family and friends. I am a <i>simple person</i> who enjoys exploring new
+          things and creating happy memories.</p>
+        <p class="alt-text">[Image: profile picture of Hawa]</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Purpose of This Website</h2>
+      <p>The purpose of this website is to introduce myself and share a little about my personal life,
+        interests, education, experiences, and achievements. I hope this website allows visitors to get
+        to know me better.</p>
+      <p><i>&ldquo;A little glimpse into my life, my journey, and my story.&rdquo;</i></p>
+    </section>
+
+    <section class="card w3-center">
+      <h2>Explore</h2>
+      <a class="pill" href="biodata.html">My Biodata</a>
+      <a class="pill" href="education.html">My Education</a>
+      <a class="pill" href="experience.html">My Experience</a>
+      <a class="pill" href="family.html">My Family</a>
+      <a class="pill" href="gallery.html">My Gallery</a>
+    </section>
+
+    <p class="w3-center"><a class="pill" href="#top">&#8679; Back to top</a></p>
+  </main>
+
+  <!-- Statement of ownership, authority and dates -->
+  <footer class="w3-container w3-center w3-padding-16">
+    <p><b>This website is owned and maintained by Siti Hawa Ramadhani</b> (UiTM ID: 2024276682)<br>
+      Diploma student, JSI110 (Class JSI1105D, Semester 5), Faculty of Information Science, UiTM Segamat<br>
+      IMD318 Individual Project | Lecturer: Madam Ummu Asyikin Binti Othman<br>
+      Contact: <a href="mailto:sitihawaramadhani119@gmail.com">sitihawaramadhani119@gmail.com</a></p>
+    <p>Created: 27 November 2026 | Last updated: 27 November 2026 | Information collected: 27 November 2026</p>
+    <p>&copy; 2026 Siti Hawa Ramadhani</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

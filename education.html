@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Siti Hawa Ramadhani">
+  <meta name="description" content="Education page of Siti Hawa Ramadhani's personal website">
+  <title>Education | About Me - Hawa</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display|Poppins">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Accessibility tools and digital clock -->
+  <div class="tools w3-container w3-padding-small w3-center w3-small">
+    <span id="clock"></span> &nbsp;
+    <button onclick="changeText(10)">A+ Bigger text</button>
+    <button onclick="changeText(-10)">A- Smaller text</button>
+    <button onclick="toggleMode('contrast')">High contrast</button>
+    <button onclick="toggleMode('text-only')">Text only</button>
+    <a href="links.html#support">Support software</a>
+  </div>
+
+  <!-- Navigation menu -->
+  <nav class="menu w3-bar w3-center">
+    <button class="w3-bar-item w3-button w3-hide-large" onclick="toggleMenu()">&#9776; Menu</button>
+    <a href="index.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Home</a>
+    <a href="biodata.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Biodata</a>
+    <a href="education.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium active">Education</a>
+    <a href="experience.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Experience</a>
+    <a href="family.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Family</a>
+    <a href="gallery.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Gallery</a>
+    <a href="multimedia.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Multimedia</a>
+    <a href="links.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Links</a>
+    <a href="sitemap.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Site Map</a>
+    <a href="search.html" class="w3-bar-item w3-button w3-hide-small w3-hide-medium">Search</a>
+    <div id="smallMenu" class="w3-bar-block w3-hide w3-hide-large">
+      <a href="index.html" class="w3-bar-item w3-button">Home</a>
+      <a href="biodata.html" class="w3-bar-item w3-button">Biodata</a>
+      <a href="education.html" class="w3-bar-item w3-button active">Education</a>
+      <a href="experience.html" class="w3-bar-item w3-button">Experience</a>
+      <a href="family.html" class="w3-bar-item w3-button">Family</a>
+      <a href="gallery.html" class="w3-bar-item w3-button">Gallery</a>
+      <a href="multimedia.html" class="w3-bar-item w3-button">Multimedia</a>
+      <a href="links.html" class="w3-bar-item w3-button">Links</a>
+      <a href="sitemap.html" class="w3-bar-item w3-button">Site Map</a>
+      <a href="search.html" class="w3-bar-item w3-button">Search</a>
+    </div>
+  </nav>
+
+  <!-- Page heading -->
+  <header class="hero">
+    <span class="float w3-xxlarge text-rose" aria-hidden="true">&#10047;</span>
+    <h1>Education</h1>
+    <p><i>My learning journey</i></p>
+  </header>
+
+  <main id="content" class="w3-container w3-padding-24">
+
+    <section class="card w3-responsive">
+      <table class="pretty">
+        <caption>Education Background</caption>
+        <thead>
+          <tr><th scope="col">Level</th><th scope="col">Year</th><th scope="col">Institution</th>
+            <th scope="col">Qualification</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Primary</th><td>2013 - 2018</td>
+            <td><a href="https://sites.google.com/moe-dl.edu.my/portalskpandanjaya/halaman-utama" target="_blank" rel="noopener">SK Pandan Jaya</a></td>
+            <td><abbr title="Ujian Pencapaian Sekolah Rendah">UPSR</abbr></td></tr>
+          <tr><th scope="row">Secondary</th><td>2019 - 2024</td>
+            <td><a href="https://smkpandanjaya.weebly.com/maklumat-sekolah.html" target="_blank" rel="noopener">SMK Pandan Jaya</a></td>
+            <td><abbr title="Sijil Pelajaran Malaysia">SPM</abbr></td></tr>
+          <tr><th scope="row">Tertiary</th><td>2024 - 2027</td>
+            <td><a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener"><abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat</a></td>
+            <td>Diploma (in progress)</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4" class="w3-center"><i>Click an institution name to visit its website.</i></td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>My Schools</h2>
+      <div class="w3-row-padding">
+        <figure class="w3-half w3-margin-0">
+          <img src="images/edu-smk.jpg" class="photo" alt="SMK Pandan Jaya school building">
+          <figcaption>SMK Pandan Jaya</figcaption>
+        </figure>
+        <figure class="w3-half w3-margin-0">
+          <img src="images/edu-sk.jpg" class="photo" alt="Primary school entrance signboard">
+          <figcaption>My primary school days</figcaption>
+        </figure>
+      </div>
+      <p class="alt-text">[Images: SMK Pandan Jaya building and a primary school signboard]</p>
+    </section>
+
+    <p class="w3-center"><a class="pill" href="#top">&#8679; Back to top</a></p>
+  </main>
+
+  <!-- Statement of ownership, authority and dates -->
+  <footer class="w3-container w3-center w3-padding-16">
+    <p><b>This website is owned and maintained by Siti Hawa Ramadhani</b> (UiTM ID: 2024276682)<br>
+      Diploma student, JSI110 (Class JSI1105D, Semester 5), Faculty of Information Science, UiTM Segamat<br>
+      IMD318 Individual Project | Lecturer: Madam Ummu Asyikin Binti Othman<br>
+      Contact: <a href="mailto:sitihawaramadhani119@gmail.com">sitihawaramadhani119@gmail.com</a></p>
+    <p>Created: 27 November 2026 | Last updated: 27 November 2026 | Information collected: 27 November 2026</p>
+    <p>&copy; 2026 Siti Hawa Ramadhani</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
